@@ -1,0 +1,12 @@
+{
+  "name": "resume-to-portfolio-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node run.mjs",
+    "test:screenshots": "node run.mjs --screenshots"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}
